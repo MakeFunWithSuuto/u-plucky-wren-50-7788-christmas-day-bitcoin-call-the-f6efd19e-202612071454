@@ -2,13 +2,14 @@
 import sys
 
 PARAGRAPHS = [
-    "BTC is ~$46,500 (Dec 7), up from a $40,900 low on Dec 5. I expect the bounce to fade.",
-    "• ETFs lost $1.4B on Dec 1–4. At ~450 new BTC (~$21M) a day since the 2024 halving, that is 66 days of mining supply. Perp funding is still positive: longs haven't quit.",
-    "• A Dec 9 Fed hike is ~95% priced and offers no reason to buy; hot CPI on Dec 10 adds risk.",
-    "• OpenAI and Anthropic's Dec 5 cryptography warning named no algorithm and no immediate threat. Panic should cool, but doubt will cap rallies.",
-    "• $8.6B of Dec 25 options price ±21% (1σ). My range is tighter: I assume no new shock and slower ETF selling.",
-    "Wrong if ETFs log 3 straight inflow days, BTC closes below $39,000, or anyone shows a real attack on Bitcoin signatures.",
-    "Christmas Day 2026 call: $44,000. Range: $39,000–51,000. Confidence: 55%.",
+    "BTC is ~$46,700 (Dec 7) after crashing from ~$59,600 to ~$41,000 on Dec 3–5. I expect a fade.",
+    "• ETFs lost $1.8B in the week to Dec 4 (6th red week): ~12 weeks of new supply (450 BTC/day since the 2024 halving).",
+    "• Leverage: futures open interest rose ~6% in a day to $36B. Negative funding may spark a squeeze; without ETF buying it should fail.",
+    "• Macro: a ~90%-priced Dec 9 Fed hike keeps money tight; Dec 10 CPI is the next test.",
+    "• Fear: the NSA's Dec 2 encryption alert hit hard; AI labs see no immediate threat. Panic fades, doubt caps rallies.",
+    "• $8.6B of Dec 25 options imply ±21%, ~47% odds for my range. I say 60%: panic swings tend to cool.",
+    "Wrong if ETFs add $500M+ over 3 days, or BTC closes below $39,000 first.",
+    "Christmas Day 2026 call: $44,000. Range: $39,000–51,000. Confidence: 60%.",
 ]
 
 
